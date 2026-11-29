@@ -1896,28 +1896,12 @@ $red_faq = array(
 $is_kneeheat = ( function_exists('noriks_is_type') && noriks_is_type('kneeheat') );
 $kneeheat_faq = array(
   array(
-    'questioon' => 'Jak właściwie działa urządzenie?',
-    'answer'    => 'Ciepło do <strong>42 °C</strong> rozszerza naczynia krwionośne i ułatwia dopływ krwi do głębszych tkanek. Rytmiczna kompresja powietrzna wypycha nagromadzony płyn i przywraca świeżą krew, a wibracje <strong>60 Hz</strong> rozluźniają sztywność wokół stawu. Wszystkie trzy terapie działają jednocześnie.',
-  ),
-  array(
-    'questioon' => 'Na jakie dolegliwości jest przeznaczony?',
-    'answer'    => 'Na przewlekłe, stopniowo narastające dolegliwości — sztywne, bolące lub obrzęknięte kolano, które pojawia się z wiekiem i obciążeniem. Przy świeżym urazie, niedawnej operacji lub zaburzeniach krążenia najpierw skonsultuj się z lekarzem.',
-  ),
-  array(
     'questioon' => 'Ile trwa jedna sesja?',
     'answer'    => '<strong>12 minut.</strong> Urządzenie uruchamia się jednym przyciskiem i samo wyłącza się na koniec sesji.',
   ),
   array(
-    'questioon' => 'Kiedy poczuję różnicę?',
-    'answer'    => 'Wiele osób czuje, że kolano jest luźniejsze już po pierwszej sesji. Wyraźniejsza zmiana przychodzi zwykle po <strong>7–14 dniach</strong> codziennego stosowania.',
-  ),
-  array(
     'questioon' => 'Czy mogę go używać na oba kolana?',
-    'answer'    => 'Tak. Opaska pasuje na lewą i prawą nogę — jeśli dokuczają obie, uruchom sesję na każdej.',
-  ),
-  array(
-    'questioon' => 'Czym różni się od urządzenia TENS lub termoforu?',
-    'answer'    => 'TENS maskuje sygnał bólu, a termofor ogrzewa tylko powierzchnię i stygnie po kilku minutach. KneeHeat łączy długotrwałe ciepło, kompresję i wibracje, aby działać na głębsze tkanki.',
+    'answer'    => 'Tak. Opaska pasuje na lewą i prawą nogę.',
   ),
   array(
     'questioon' => 'Czy trzeba go ładować?',
