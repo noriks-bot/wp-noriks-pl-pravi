@@ -159,6 +159,18 @@ function noriks_manuals_list() {
             'title' => 'NORIKS WineCooler — schładzacz do wina z nalewakiem',
             'sub'   => 'Pręt ze stali nierdzewnej, który chłodzi butelkę od środka i nalewa bez kapania.',
         ),
+        array(
+            'file'  => 'noriks-shiftclog.pdf',
+            'sku'   => 'NORIKS-CLOGS',
+            'title' => 'NORIKS ShiftClog — chodaki robocze z miękką podeszwą',
+            'sub'   => 'Gruba, miękka podeszwa, amortyzacja pięty i antypoślizgowy bieżnik na cały dzień.',
+        ),
+        array(
+            'file'  => 'noriks-shapeshorts.pdf',
+            'sku'   => 'NORIKS-SHORTS-2',
+            'title' => 'NORIKS ShapeShorts — męskie spodenki kompresyjne z wysokim stanem',
+            'sub'   => 'Celowana kompresja na talii i brzuchu, wysoki pas ze wzmocnieniami, bezszwowa tkanina.',
+        ),
     );
 }
 

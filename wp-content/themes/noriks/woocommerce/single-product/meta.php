@@ -1083,6 +1083,8 @@ Wystarczy, że napiszesz do nas maila z informacją, że chcesz wymiany, a my od
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — poduszka na całe ciało w kształcie litery S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — butelka na wodę wodorową z elektrolizą PEM' ),
         'winecooler' => array( 'noriks-winecooler.pdf', 'NORIKS WineCooler — schładzacz do wina z nalewakiem' ),
+        'shiftclog' => array( 'noriks-shiftclog.pdf', 'NORIKS ShiftClog — chodaki robocze z miękką podeszwą' ),
+        'shapeshorts' => array( 'noriks-shapeshorts.pdf', 'NORIKS ShapeShorts — męskie spodenki kompresyjne z wysokim stanem' ),
     );
     $noriks_manual = null;
     if ( function_exists('noriks_is_type') ) {
