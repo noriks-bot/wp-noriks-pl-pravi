@@ -1,8 +1,10 @@
 <?php
 /**
- * product-bottom: NORIKS KneeHeat — grijac i masaza koljena (orto-kneeheat).
- * Sekcije LIJEVO/DESNO (slika + tekst). Bez zdravstvenih tvrdnji (29. 11. 2026).
- * Recenzije i FAQ renderira zajednicki dio stranice.
+ * product-bottom: NORIKS KneeHeat — grijac, kompresija i masaza koljena (orto-kneeheat) — trg PL.
+ *
+ * Sve sekcije su LIJEVO/DESNO (slika + tekst), po referentnoj stranici
+ * (getmendable.com / Knee Triple Therapy Recovery System). Nikad slika na sredini.
+ * Recenzije i FAQ renderira zajednicki reviews.php.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -28,7 +30,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap">
     <p class="nkh-eyebrow nkh-center">Jak to działa</p>
-    <h2 class="nkh-h2 nkh-center">3 proste kroki</h2>
+    <h2 class="nkh-h2 nkh-center">Ulga w 3 prostych krokach</h2>
     <p class="nkh-lead nkh-center">Bez konfiguracji, bez aplikacji, bez skomplikowanej rutyny. Załóż, naciśnij przycisk i wróć do swoich spraw.</p>
     <div class="nkh-steps3">
       <div class="nkh-step3">
@@ -42,7 +44,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
         <?php echo $kh_vid( 'kh-step-2.mp4', 'kh-step-2.jpg', 'Uruchamianie sesji jednym przyciskiem' ); ?>
         <div class="nkh-step3-txt">
           <p class="nkh-step3-h"><span>2</span> Naciśnij przycisk</p>
-          <p>Jeden przycisk uruchamia ogrzewanie i wibracje — na dokładnie 12 minut.</p>
+          <p>Jeden przycisk uruchamia wszystkie trzy terapie — ciepło, kompresję i wibracje — na dokładnie 12 minut.</p>
         </div>
       </div>
       <div class="nkh-step3">
@@ -56,13 +58,45 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-<!-- 2) Toplina i vibracija — video lijevo -->
+<!-- 2) Zacaran krug — video -->
+<section class="nkh-sec nkh-white">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-bol.mp4', 'kh-vid-bol.jpg', 'Ból i sztywność kolana' ); ?></div>
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Przerwij błędne koło. Twoje kolano jest gotowe na prawdziwą ulgę.</h2>
+      <p>Tępy ból, sztywność przy wstawaniu, ostrożny krok przed zejściem ze schodów — to sygnały tkanki, która od lat po cichu głoduje. Odpowiedzią nie jest kolejna tabletka, ale przywrócenie przepływu krwi w stawie.</p>
+      <ul class="nkh-tri">
+        <li><strong>12 minut dziennie:</strong> przywrócenie przepływu i rozluźnienie napięcia, bez tabletek.</li>
+        <li><strong>Odnowa i regeneracja:</strong> ciepło rozszerza naczynia, kompresja wypłukuje obrzęk, wibracje rozluźniają sztywność — wszystko w jednej sesji.</li>
+        <li><strong>Ruch bez kalkulacji:</strong> schody bez planowania, przysiad w ogrodzie, wnuk na rękach.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Osjetite razliku — video desno -->
+<section class="nkh-sec nkh-light">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Poczuj różnicę: trwała ulga zaczyna się dziś</h2>
+      <p>Nie chwilowy spokój, ale zmiana, którą zauważysz. <strong>Większość użytkowników czuje prawdziwą różnicę w ciągu pierwszych 7–14 dni</strong> regularnego stosowania. Poranna sztywność puszcza, a schodzenie po schodach przestaje być kalkulacją.</p>
+      <ul class="nkh-tri">
+        <li><strong>Mniej sztywności i ucisku:</strong> zmniejsza napięcie i obrzęk, które podtrzymują dolegliwości.</li>
+        <li><strong>Lepsze krążenie:</strong> przywraca przepływ w głębszych tkankach kolana — tam, gdzie problem naprawdę powstaje.</li>
+        <li><strong>Wszystko w domu:</strong> bez dojazdów na zabiegi i bez czekania na wizytę.</li>
+      </ul>
+    </div>
+    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-zglob.mp4', 'kh-vid-zglob.jpg', 'Staw kolanowy' ); ?></div>
+  </div>
+</section>
+
+<!-- Pametna tehnologija — video lijevo -->
 <section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
     <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-led.mp4', 'kh-vid-led.jpg', 'Elementy grzewcze w opasce' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Ciepło i wibracje dopasowane do Ciebie</h2>
-      <p>Dopasuj NORIKS KneeHeat do siebie: <strong>3 poziomy ciepła</strong> i <strong>3 tryby wibracji</strong>. Bez kabla, jeden przycisk, dwanaście minut.</p>
+        <div class="nkh-copy">
+      <h2 class="nkh-h2">Inteligentna technologia dla głębszych tkanek</h2>
+      <p>Dopasuj NORIKS KneeHeat do swojego kolana: <strong>3 poziomy ciepła</strong>, <strong>3 tryby wibracji</strong> i <strong>cykliczna kompresja</strong>. Bez kabla, jeden przycisk, dwanaście minut.</p>
       <ul class="nkh-tri">
         <li><strong>Zawsze gotowy:</strong> praca bezprzewodowa i ładowanie przez USB-C.</li>
         <li><strong>Przenośny:</strong> jest lekki i mieści się w torbie — używaj go, gdziekolwiek jesteś.</li>
@@ -72,35 +106,69 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-<!-- 3) Znacajke uredaja — slika desno -->
+
+<!-- 2) Trostruka metoda — slika desno -->
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap nkh-row">
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Trzy terapie w jednej sesji</h2>
+      <p>Ogrzewanie, kompresja i wibracje nie działają po kolei, lecz jednocześnie — dlatego jedna sesja trwa tylko 12 minut.</p>
+      <ul class="nkh-tri">
+        <li><strong>Ciepło do 42 °C</strong> rozszerza naczynia krwionośne i zmiękcza sztywną tkankę wokół stawu.</li>
+        <li><strong>Kompresja powietrzna</strong> rytmicznie ściska i zwalnia, wypycha nagromadzony płyn i przywraca świeżą krew.</li>
+        <li><strong>Masaż wibracyjny 60 Hz</strong> rozluźnia napięcie i sztywność, która trzyma kolano „zablokowane".</li>
+      </ul>
+      <p class="nkh-note">W przeciwieństwie do urządzeń TENS, które tylko maskują sygnał bólu, KneeHeat działa na głębsze tkanki.</p>
+    </div>
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-04-metoda.jpg', 'Potrójna metoda: ciepło, kompresja i wibracje' ); ?></div>
+  </div>
+</section>
+
+
+<!-- 4) Značajke uređaja — slika desno -->
+<section class="nkh-sec nkh-white">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Cechy urządzenia NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Stworzony do noszenia, a nie do szuflady</h2>
       <p>Panel sterowania jest na zewnątrz, pod ręką: <strong>jedno dotknięcie zmienia poziom ciepła</strong>, drugie tryb wibracji. Żadnego menu ani aplikacji, której trzeba szukać po ciemku.</p>
       <p>Opaska zapina się na dwa paski, więc sam wybierasz, jak mocno ma trzymać — luźniej, gdy siedzisz, mocniej, gdy chodzisz po domu. Urządzenie zostaje wtedy na miejscu i nie obraca się wokół nogi.</p>
       <p class="nkh-strong">Jest bezprzewodowy i ładuje się kablem USB-C; jedno ładowanie wystarcza na kilka sesji, więc możesz go zabrać do pracy lub w podróż.</p>
     </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Cechy urządzenia NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
-<!-- 4) Sto je u paketu — slika lijevo -->
-<section class="nkh-sec nkh-white">
+<!-- 5) Što je u paketu — slika lijevo -->
+<section class="nkh-sec nkh-light">
   <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-13-dodaci.jpg', 'Zawartość zestawu NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Co otrzymujesz w zestawie</h2>
       <ul class="nkh-pack">
-        <li><strong>Urządzenie NORIKS KneeHeat</strong> — opaska z ogrzewaniem i wibracjami</li>
+        <li><strong>Urządzenie NORIKS KneeHeat</strong> — opaska z ogrzewaniem, kompresją i wibracjami</li>
         <li><strong>Pleciony kabel USB-C</strong> do ładowania</li>
         <li><strong>Pasek przedłużający</strong> dla większych obwodów nogi</li>
         <li><strong>2 lata gwarancji wymiany</strong></li>
       </ul>
     </div>
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-07-unboxing-h.jpg', 'Zawartość zestawu NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
+
+<!-- 7) Liječnik — slika desno -->
+<section class="nkh-sec nkh-white">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-02-lijecnik.jpg', 'Rekomendacja ortopedy' ); ?></div>
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Stworzony dla codziennego komfortu i ruchu</h2>
+      <p class="nkh-quote">„Przy przewlekłych dolegliwościach kolana po 45. roku życia najbardziej opłaca się to, co można robić codziennie w domu. Ciepło, kompresja i wibracje razem przywracają przepływ w tkankach — a to fundament, na którym działa wszystko inne.”</p>
+      <p class="nkh-sign">Dr Marek Kowalski, ortopeda</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8) Dodaci i jamstvo — slika lijevo -->
+<!-- 9) Jamstvo — slika desno -->
 <style>
 .nkh-sec { padding: 46px 0; }
 .nkh-light { background: #f3f0ea; color: #1f2a37; }

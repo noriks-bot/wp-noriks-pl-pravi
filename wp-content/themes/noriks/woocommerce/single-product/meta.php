@@ -546,7 +546,7 @@ $is_mixed_bundle = has_term( array( 'komplety','orto-starter','pakiety-startowe'
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('kneeheat', $current_product_id) ): ?>
 
-                <strong>NORIKS KneeHeat</strong> to opaska na kolano z ogrzewaniem do 42 °C i masażem wibracyjnym 60 Hz.<br><br>Program trwa 12 minut i uruchamia się jednym przyciskiem — bez aplikacji, bez ustawiania i bez kabla. Masz do dyspozycji 3 poziomy ciepła i 3 tryby wibracji.<br><br>Opaska ma ergonomiczny kształt i trzyma się na regulowanych paskach; pasuje na lewe i prawe kolano, a w zestawie jest też pasek przedłużający dla większych obwodów. Materiał przy skórze jest miękki i przewiewny.<br><br>Urządzenie ładuje się dołączonym kablem USB-C, a jedno ładowanie wystarcza na kilka sesji. Otrzymujesz 2 lata gwarancji wymiany.
+                <strong>NORIKS KneeHeat</strong> to opaska na kolano, która w jednej sesji łączy trzy terapie: ciepło do 42 °C, kompresję powietrzną i masaż wibracyjny 60 Hz. Ciepło rozszerza naczynia krwionośne i ułatwia dopływ krwi do głębszych tkanek, rytmiczna kompresja wypycha nagromadzony płyn, a wibracje rozluźniają sztywność wokół stawu.<br><br>Sesja trwa 12 minut i uruchamia się jednym przyciskiem — bez aplikacji, bez ustawiania i bez kabla. Masz do dyspozycji 3 poziomy ciepła i 3 tryby wibracji, więc intensywność dopasujesz do dnia i dolegliwości.<br><br>Opaska ma ergonomiczny kształt i trzyma się na regulowanych paskach; pasuje na lewe i prawe kolano, a w zestawie jest też pasek przedłużający dla większych obwodów. Materiał przy skórze jest miękki i przewiewny.<br><br>Urządzenie ładuje się dołączonym kablem USB-C, a jedno ładowanie wystarcza na kilka sesji. Otrzymujesz 2 lata gwarancji wymiany.
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('red', $current_product_id) ): ?>
 
@@ -996,6 +996,7 @@ Wystarczy, że napiszesz do nas maila z informacją, że chcesz wymiany, a my od
         'tradesman' => array( 'noriks-tradesman.pdf', 'NORIKS Tradesman — skarpety robocze z amortyzacją i wsparciem łuku stopy' ),
         'bowl' => array( 'noriks-bowl.pdf', 'NORIKS Bowl — ortopedyczna miska dla psa z pochyleniem 15°' ),
         'cloud' => array( 'noriks-cloud.pdf', 'NORIKS Cloud — ortopedyczna poduszka między kolana' ),
+        'kneeheat' => array( 'noriks-kneeheat.pdf', 'NORIKS KneeHeat — ogrzewanie, kompresja i masaż kolana' ),
         'mamafit' => array( 'noriks-mamafit.pdf', 'NORIKS MamaFit — poporodowe majtki kompresyjne 360°' ),
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — poduszka na całe ciało w kształcie litery S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — butelka na wodę wodorową z elektrolizą PEM' ),

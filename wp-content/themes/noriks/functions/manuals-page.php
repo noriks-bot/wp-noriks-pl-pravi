@@ -130,6 +130,12 @@ function noriks_manuals_list() {
             'sub'   => 'Do spania na boku: utrzymuje kolana i biodra w jednej linii, z regulowaną taśmą, która trzyma ją na miejscu przez całą noc.',
         ),
         array(
+            'file'  => 'noriks-kneeheat.pdf',
+            'sku'   => 'NORIKS-KNEEHEAT',
+            'title' => 'NORIKS KneeHeat — ogrzewanie, kompresja i masaż kolana',
+            'sub'   => 'Trzy terapie w jednej sesji: ciepło do 42 °C, kompresja powietrzna i wibracje 60 Hz. Sesja trwa 12 minut.',
+        ),
+        array(
             'file'  => 'noriks-mamafit.pdf',
             'sku'   => 'NORIKS-SLIM-2',
             'title' => 'NORIKS MamaFit — poporodowe majtki kompresyjne 360°',
