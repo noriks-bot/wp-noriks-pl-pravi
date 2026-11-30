@@ -224,6 +224,23 @@ $is_mixed_bundle = has_term( array( 'komplety','orto-starter','pakiety-startowe'
 <!-- my thre icons content -->
 
 
+<?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) : // ShiftClog: ikone klomp namesto ikon oblacil (pristajanje/zracnost), kot HR
+  $nsc_ik = get_template_directory_uri() . '/img/shiftclog/'; ?>
+<div class="features">
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-1.svg' ); ?>" alt="">
+      <p>Miękka podeszwa</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-2.svg' ); ?>" alt="">
+      <p>Szeroki nosek</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-3.svg' ); ?>" alt="">
+      <p>Podeszwa antypoślizgowa</p>
+    </div>
+  </div>
+<?php else : ?>
 <div class="features">
     <div class="feature-card">
       <img src="<?php echo get_field("singlepp_icon_img1","option"); ?>" alt="Perfect Fit">
@@ -238,6 +255,7 @@ $is_mixed_bundle = has_term( array( 'komplety','orto-starter','pakiety-startowe'
        <p><?php echo get_field("singlepp_icon_t3","option"); ?></p>
     </div>
   </div>
+<?php endif; // shiftclog ?>
 
 
 <style>
@@ -520,6 +538,10 @@ $is_mixed_bundle = has_term( array( 'komplety','orto-starter','pakiety-startowe'
 
                 <strong>NORIKS Slim</strong> to majtki modelujące z wysokim stanem. Szeroki pas przechodzi na krzyż przez brzuch i biegnie dalej na biodra i plecy, więc kompresja rozkłada się wokół całej talii, a nie ściska w jednej linii.<br><br>Brzuch jest wygładzony, talia wygląda na węższą, a ubrania leżą prościej — bez fałd nad spodniami i bez brzegu odznaczającego się pod sukienką.<br><br>Dzianina jest cienka, miękka i przewiewna, z elastycznymi siateczkowymi wstawkami i bawełnianą wkładką. Majtki nie rolują się w dół i nie zsuwają w ciągu dnia, więc zakładasz je rano i zapominasz o nich do wieczora.<br><br>Dostępne są w sześciu kolorach (czarny, cielisty, granatowy, liliowy, fuksja i śliwkowy) i rozmiarach od XS do 5XL. Rozmiar wybieraj według obwodu talii; jeśli jesteś między dwoma rozmiarami, weź większy.
 
+         <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+                <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
+
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
                 NORIKS Tradesman to grube skarpety robocze z bambusa dla każdego, kto cały dzień stoi i chodzi w butach roboczych – na budowie, w magazynie, w warsztacie albo zimą na dworze. Miękka amortyzacja łagodzi każdy krok na betonie i zamarzniętej ziemi, wzmocniona pięta i palce wytrzymują sztywne buty, a taśma pod łuk stopy i podwójny ściągacz trzymają skarpetę na miejscu przez całą zmianę.<br><br><strong>Skład:</strong> 56 % liocelu z bambusa, 38 % nylonu, 6 % elastanu – naturalnie odporne na przykre zapachy, odprowadzają wilgoć i są bardzo miękkie dla skóry. <strong>Wykonanie:</strong> wsparcie kostki 360°, taśma pod łuk stopy, amortyzacja, wentylacja z siateczki, podwójny ściągacz z uszkiem, wzmocniona pięta. Wysokość: klasyczna, ok. 18 cm od pięty do brzegu.<br><br><strong>Rozmiary (rozmiar buta EU):</strong> 39–42, 43–45, 46–49. Kolor: czarny. <strong>Pielęgnacja:</strong> pierz na zimno, susz na powietrzu.<br><br>Z NORIKS masz 30 dni na zwrot pieniędzy, darmową dostawę powyżej 300 zł i płatność przy odbiorze.
@@ -760,6 +782,34 @@ To, co wyróżnia nasze koszulki, to klasyczny design i dbałość o detale. Tra
             <p style="margin:14px 0 0;line-height:1.6;"><strong>Jak zmierzyć:</strong> owiń centymetr wokół najwęższego miejsca tułowia, tuż nad pępkiem. Centymetr powinien być poziomo i przylegać, ale nie ściskać.</p>
           </div>
 
+    <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;">Rozmiar wybierz według swojego <strong>rozmiaru buta (EU)</strong>. Chodaki są unisex.</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#a9683f;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Rozmiar</th>
+                  <th style="padding:9px 8px;text-align:left;">Rozmiar buta (EU)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ( noriks_shiftclog_sizes() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#fdf8f5' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <?php foreach ( $r as $j => $c ) : ?>
+                    <td style="padding:9px 8px;<?php echo $j ? '' : 'font-weight:700;white-space:nowrap;'; ?>"><?php echo esc_html( $c ); ?></td>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:12px 0 0;line-height:1.6;">Jesteś między rozmiarami? Weź większy.</p>
+            <p style="margin:14px 0 0;line-height:1.6;">Jeśli rozmiar nie pasuje, masz 30 dni na zwrot lub wymianę.</p>
+          </div>
+
     <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
           <div class="noriks-size">
@@ -881,7 +931,7 @@ To, co wyróżnia nasze koszulki, to klasyczny design i dbałość o detale. Tra
 
 
     <!-- 3 - savjeti za pranje--> <!-- ukryte też na kidsnest -->
-    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) ) : // brak porad dot. prania dla pas/bunion/fisiorest/norikshers/kidsnest/ortopedski jastuk ?>
+    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) ) : // brak porad dot. prania dla pas/bunion/fisiorest/norikshers/kidsnest/ortopedski jastuk ?>
     <div class="accordion-item">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <h3><?php echo get_field("singlepp_acc_h_2","options"); ?></h3>
