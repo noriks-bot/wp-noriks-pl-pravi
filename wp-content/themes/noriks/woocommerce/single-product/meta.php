@@ -822,7 +822,6 @@ To, co wyróżnia nasze koszulki, to klasyczny design i dbałość o detale. Tra
             <table style="width:100%;border-collapse:collapse;font-size:14px;">
               <thead>
                 <tr style="background:#a9683f;color:#fff;">
-                  <th style="padding:9px 8px;text-align:left;">Rozmiar</th>
                   <th style="padding:9px 8px;text-align:left;">Rozmiar buta (EU)</th>
                 </tr>
               </thead>

@@ -7,7 +7,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 $noriks_st = array(
     'uvod'    => 'Rozmiar wybierz według swojego <strong>rozmiaru buta (EU)</strong>. Chodaki są unisex.',
-    'glava'   => array( 'Rozmiar', 'Rozmiar buta (EU)' ),
+    'glava'   => array( 'Rozmiar buta (EU)' ),
     'vrstice' => function_exists( 'noriks_shiftclog_sizes' ) ? noriks_shiftclog_sizes() : array(),
     'opomba'  => 'Jesteś między rozmiarami? Weź większy.',
 );
