@@ -167,7 +167,7 @@ function noriks_manuals_list() {
         ),
         array(
             'file'  => 'noriks-shapeshorts.pdf',
-            'sku'   => 'NORIKS-SHORTS-2',
+            'sku'   => array( 'NORIKS-SHAPE', 'NORIKS-SHORTS-2' ),
             'title' => 'NORIKS ShapeShorts — męskie spodenki kompresyjne z wysokim stanem',
             'sub'   => 'Celowana kompresja na talii i brzuchu, wysoki pas ze wzmocnieniami, bezszwowa tkanina.',
         ),

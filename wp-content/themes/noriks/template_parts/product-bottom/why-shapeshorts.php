@@ -24,12 +24,12 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Kompresja tam, gdzie trzeba</h2>
 <p>Wysoki elastyczny pas z usztywnieniami trzyma brzuch i talię, a krój <strong>unosi pośladki i podtrzymuje uda</strong>. Ubranie leży prościej, a Ty wyglądasz schludniej – bez uciążliwego ucisku.</p>
-<p>✔ Gładszy brzuch i zgrabniejsza talia<br>✔ Otwór z przodu<br>✔ Czarne i białe, 5 rozmiarów</p>
-<p class="fis-exp-author"><strong>Zobacz z bliska</strong><br>Krój, pas i kolory.</p></div>
+<p>✔ Gładszy brzuch i zgrabniejsza talia<br>✔ Otwór z przodu<br>✔ Kolor czarny, 7 rozmiarów: S–4XL</p>
+<p class="fis-exp-author"><strong>Zobacz z bliska</strong><br>Krój, pas i tkanina.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Wysoki stan</div><div class="fis-exp-role">Usztywnienia, nie roluje się</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Elastyczna tkanina</div><div class="fis-exp-role">Idzie za każdym ruchem</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Czarne i białe</div><div class="fis-exp-role">Pod ciemne i jasne ubrania</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Kolor czarny</div><div class="fis-exp-role">Niewidoczne pod ubraniem</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Do każdego stroju</p><h2 class="fis-h2 fis-center">Pod polo, w biurze i w garniturze</h2><div class="fis-thermo-grid">
@@ -45,9 +45,9 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 <div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Otwór z przodu</div><p class="fis-upg-text">Praktyczne przez cały dzień.</p></div>
 </div></div></section>
 
-<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Łatwa pielęgnacja</h2><p>Pierz w pralce na zimno, bez wybielacza i płynu do płukania. Susz na powietrzu – tkanina dłużej zachowa kompresję.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-dry.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Łatwa pielęgnacja</h2><p>Pierz w pralce na zimno, bez wybielacza i płynu do płukania. Susz na powietrzu – tkanina dłużej zachowa kompresję.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nss . 'noriks-shapeshorts-3-kosi.jpg' ); ?>" alt="NORIKS ShapeShorts" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">OPŁACALNY ZAKUP</p><h2 class="fis-h2">Dwie czarne i jedne białe</h2><p>Jedne spodenki kosztują <span data-price="1">125 zł</span>. Pakiet 3 sztuk kosztuje <span data-price="3">270 zł</span>, czyli tylko <span data-price="3-unit">90 zł</span> za sztukę. Z 30 dniami na zwrot pieniędzy lub wymianę rozmiaru.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div><div class="fis-row2-copy"><p class="fis-eyebrow">OPŁACALNY ZAKUP</p><h2 class="fis-h2">Trzy sztuki w niższej cenie</h2><p>Jedne spodenki kosztują <span data-price="1">125 zł</span>. Pakiet 3 sztuk kosztuje <span data-price="3">270 zł</span>, czyli tylko <span data-price="3-unit">90 zł</span> za sztukę. Z 30 dniami na zwrot pieniędzy lub wymianę rozmiaru.</p></div></div></section>
 
 <style>
 /* 2) Video hero */
