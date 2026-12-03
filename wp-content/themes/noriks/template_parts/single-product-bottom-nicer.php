@@ -1806,7 +1806,7 @@ $shiftclog_faq = array(
   array('questioon' => 'Jak je czyścić?',
     'answer'    => 'Po prostu przetrzyj je wilgotną ściereczką lub opłucz wodą. Szybko schną i łatwo utrzymać je w czystości.'),
   array('questioon' => 'Jakie kolory są dostępne?',
-    'answer'    => 'Czarny, beżowy i kremowy. Możesz też zamówić kilka par w różnych kolorach.'),
+    'answer'    => 'Czarny i beżowy. Możesz też zamówić kilka par w różnych kolorach.'),
   array('questioon' => 'Czy mogę je zwrócić lub wymienić?',
     'answer'    => 'Tak. Masz 30 dni na zwrot pieniędzy. Dostawa jest darmowa przy zamówieniach powyżej 300 zł, a płacisz za pobraniem, gdy paczka dotrze.'),
 );

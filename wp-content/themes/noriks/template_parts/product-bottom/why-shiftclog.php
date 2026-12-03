@@ -23,18 +23,18 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Stworzone na cały dzień na nogach</h2>
 <p>W przeciwieństwie do sztywnych butów z twardą podeszwą NORIKS ShiftClog <strong>podążają za naturalnym ruchem stopy</strong>. Gruba miękka podeszwa amortyzuje krok, szeroki nosek daje palcom miejsce, a bieżnik zapewnia pewność.</p>
-<p>✔ Miękka podeszwa i amortyzacja pięty<br>✔ Wystarczy wsunąć – bez sznurówek<br>✔ Czarne, beżowe i kremowe, rozmiary 36–47</p>
+<p>✔ Miękka podeszwa i amortyzacja pięty<br>✔ Wystarczy wsunąć – bez sznurówek<br>✔ Czarne i beżowe, rozmiary 36–47</p>
 <p class="fis-exp-author"><strong>Zobacz z bliska</strong><br>Podeszwa, elastyczność i kolory.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Miękka podeszwa</div><div class="fis-exp-role">Amortyzacja pięty</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-flex.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Elastyczne</div><div class="fis-exp-role">Idą za każdym krokiem</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Trzy kolory</div><div class="fis-exp-role">Czarne, beżowe i kremowe</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors-crna-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Dwa kolory</div><div class="fis-exp-role">Czarne i beżowe</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Gdzie je nosić</p><h2 class="fis-h2 fis-center">W kuchni, na mokrej podłodze i w ogrodzie</h2><div class="fis-thermo-grid">
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-chef.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Cała zmiana w kuchni</div></div>
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-wet.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Pewnie na mokrej podłodze</div></div>
-<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">W domu i w ogrodzie</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">W domu i w ogrodzie</div></div>
 </div></div></section>
 
 <section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Szczegóły, które robią różnicę</h2><div class="fis-upg-grid">
@@ -46,7 +46,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Czyste w minutę</h2><p>Opłucz je pod bieżącą wodą lub przetrzyj wilgotną ściereczką – i są gotowe na kolejną zmianę.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-rinse.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">OPŁACALNY ZAKUP</p><h2 class="fis-h2">Jedna para do pracy, jedna do domu, jedna do ogrodu</h2><p>Jedna para kosztuje <span data-price="1">205 zł</span>. Pakiet 3 par kosztuje <span data-price="3">435 zł</span>, czyli tylko <span data-price="3-unit">145 zł</span> za parę. Z 30 dniami na zwrot pieniędzy lub wymianę rozmiaru.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para-crna-bez.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">OPŁACALNY ZAKUP</p><h2 class="fis-h2">Jedna para do pracy, jedna do domu, jedna do ogrodu</h2><p>Jedna para kosztuje <span data-price="1">205 zł</span>. Pakiet 3 par kosztuje <span data-price="3">435 zł</span>, czyli tylko <span data-price="3-unit">145 zł</span> za parę. Z 30 dniami na zwrot pieniędzy lub wymianę rozmiaru.</p></div></div></section>
 
 <style>
 /* 2) Video hero */
