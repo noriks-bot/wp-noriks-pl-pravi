@@ -55,6 +55,18 @@ if ( function_exists( 'noriks_is_type' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shiftclog' );
     } elseif ( noriks_is_type( 'shapeshorts' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shapeshorts' );
+    } elseif ( noriks_is_type( 'tank' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-tank' );
+    } elseif ( noriks_is_type( 'utilitypants' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-utilitypants' );
+    } elseif ( noriks_is_type( 'puretitan' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-puretitan' );
+    } elseif ( noriks_is_type( 'gordura' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-gordura' );
+    } elseif ( noriks_is_type( 'leash' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-leash' );
+    } elseif ( noriks_is_type( 'kneesleeve' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-kneesleeve' );
     } elseif ( noriks_is_type( 'slim' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slim' );
     }
@@ -312,7 +324,7 @@ if (  has_term( array( 'koszulki' , 'orto-majica', 'orto-majica-darila'), 'produ
       <!--<h4 style="" class="highlight"><?php echo get_field("singlepp_content_standard_reviews_t1","options"); ?></h4>-->
       <h1 style="color:black;     margin-bottom: 4px;">
           
-          <?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nie tylko Tobie koszula i koszulka źle leżą przez brzuch.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nie tylko Tobie pieką stopy po długiej zmianie.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nie tylko Ty szukasz gładkiej linii pod ubraniem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nie tylko ty po całej zmianie w butach roboczych marzysz, żeby wreszcie dać odpocząć stopom.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nie tylko ciebie palą stopy po całej zmianie na nogach.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>
+          <?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Nie tylko ty masz dość ramiączek, które wrzynają się w ramiona.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Nie tylko ty potrzebujesz spodni roboczych, które wytrzymają cały dzień.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Nie tylko ty masz dość szorowania przypalonego jedzenia i kupowania nowej patelni co dwa lata.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Nie tylko ty szukasz body, którego nie widać pod ubraniem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Nie tylko tobie telefon spadł, został na stole albo zniknął w tłumie.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Nie tylko ty chcesz więcej stabilności w kolanach na treningu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nie tylko Tobie koszula i koszulka źle leżą przez brzuch.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nie tylko Tobie pieką stopy po długiej zmianie.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nie tylko Ty szukasz gładkiej linii pod ubraniem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nie tylko ty po całej zmianie w butach roboczych marzysz, żeby wreszcie dać odpocząć stopom.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nie tylko ciebie palą stopy po całej zmianie na nogach.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>
 
           Nie tylko Ty szukasz ulgi w napięciu karku.
 
@@ -374,7 +386,7 @@ if (  has_term( array( 'koszulki' , 'orto-majica', 'orto-majica-darila'), 'produ
           
           
           </h1>
-    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Tysiące mężczyzn nosi już NORIKS ShapeShorts – spodenki kompresyjne z wysokim stanem dla gładszego brzucha pod ubraniem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Tysiące klientów już nosi chodaki NORIKS ShiftClog – lekkie, z miękką podeszwą i szerokim przodem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Tysiące kobiet nosi już NORIKS Slim – bieliznę modelującą, która wygładza sylwetkę i zostaje na miejscu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Tysiące fachowców pracuje już w skarpetach NORIKS Tradesman – miękka amortyzacja, wzmocniona pięta i taśma pod łuk stopy.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Tysiące fachowców już pracuje w skarpetach NORIKS SlabProof – strefowa amortyzacja tam, gdzie krok uderza najmocniej, wzmocniona pięta i palce oraz suche stopy przez całą zmianę.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Tysiące osób używa już NORIKS NeckRelax, aby zmniejszyć ból i napięcie karku – trakcja, wibracje i ciepło w jednym urządzeniu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Tysiące osób nosi już korektor haluksów NORIKS dla mniejszego bólu i prostszego ustawienia palucha – w domu, przed telewizorem albo podczas snu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Tysiące osób nosi już pas ortopedyczny NORIKS dla mniejszego bólu i stabilniejszych pleców – w pracy, przy dźwiganiu i podczas długiego siedzenia.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Tysiące mężczyzn nosi już skarpety uciskowe NORIKS dla lżejszych i mniej zmęczonych nóg – w pracy, w podróży i na treningu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Tysiące kobiet już używa silikonowych pasków kolagenowych HERS dla gładszej, jędrniejszej i młodziej wyglądającej skóry.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Tysiące mężczyzn nosi już bokserki chłonne NORIKS dla suchości i pewności siebie – bez wkładek i pieluch.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Tysiące mężczyzn nosi już koszulkę kompresyjną NORIKS dla wygładzonego brzucha, lepszej postawy i większej pewności siebie.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Tysiące rodziców zamieniło już zwykłą poduszkę na NORIKS KidsNest – cichsze noce, oddychanie przez nos i sen, który naprawdę regeneruje.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Tysiące klientów korzysta już z poduszki ortopedycznej NORIKS ErgoSit, aby siedzieć bez bólu kości ogonowej, pleców i bioder – w aucie, biurze i w domu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Tysiące osób już chłodzi wino z NORIKS WineCooler – prętem ze stali nierdzewnej z nalewakiem, bez wiaderka z lodem i bez rozwodnionego wina.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
+    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Tysiące kobiet już nosi koszulkę NORIKS Comfort – wbudowany biustonosz bez fiszbin, szerokie miękkie ramiączka i żadnych linii biustonosza.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Tysiące fachowców już nosi NORIKS UtilityPants – rozciągliwe w 4 kierunkach, wodoodporne i z 10 kieszeniami na cały dzień pracy.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Tysiące klientów już gotuje na patelni NORIKS PureTitan – 100% czystego tytanu bez powłoki, kuta powierzchnia, do której jedzenie nie przywiera.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Tysiące klientek już nosi NORIKS ShapeBody pod codziennym ubraniem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Tysiące klientów już nosi NORIKS Leash – telefon pozostaje połączony z tobą, w mieście, na koncercie i na wodzie.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Tysiące sportowców już trenuje w opaskach NORIKS KneeSleeve – ukierunkowana kompresja, silikon antypoślizgowy i przewiewna dzianina.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Tysiące mężczyzn nosi już NORIKS ShapeShorts – spodenki kompresyjne z wysokim stanem dla gładszego brzucha pod ubraniem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Tysiące klientów już nosi chodaki NORIKS ShiftClog – lekkie, z miękką podeszwą i szerokim przodem.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Tysiące kobiet nosi już NORIKS Slim – bieliznę modelującą, która wygładza sylwetkę i zostaje na miejscu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Tysiące fachowców pracuje już w skarpetach NORIKS Tradesman – miękka amortyzacja, wzmocniona pięta i taśma pod łuk stopy.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Tysiące fachowców już pracuje w skarpetach NORIKS SlabProof – strefowa amortyzacja tam, gdzie krok uderza najmocniej, wzmocniona pięta i palce oraz suche stopy przez całą zmianę.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Tysiące osób używa już NORIKS NeckRelax, aby zmniejszyć ból i napięcie karku – trakcja, wibracje i ciepło w jednym urządzeniu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Tysiące osób nosi już korektor haluksów NORIKS dla mniejszego bólu i prostszego ustawienia palucha – w domu, przed telewizorem albo podczas snu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Tysiące osób nosi już pas ortopedyczny NORIKS dla mniejszego bólu i stabilniejszych pleców – w pracy, przy dźwiganiu i podczas długiego siedzenia.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Tysiące mężczyzn nosi już skarpety uciskowe NORIKS dla lżejszych i mniej zmęczonych nóg – w pracy, w podróży i na treningu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Tysiące kobiet już używa silikonowych pasków kolagenowych HERS dla gładszej, jędrniejszej i młodziej wyglądającej skóry.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Tysiące mężczyzn nosi już bokserki chłonne NORIKS dla suchości i pewności siebie – bez wkładek i pieluch.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Tysiące mężczyzn nosi już koszulkę kompresyjną NORIKS dla wygładzonego brzucha, lepszej postawy i większej pewności siebie.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Tysiące rodziców zamieniło już zwykłą poduszkę na NORIKS KidsNest – cichsze noce, oddychanie przez nos i sen, który naprawdę regeneruje.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Tysiące klientów korzysta już z poduszki ortopedycznej NORIKS ErgoSit, aby siedzieć bez bólu kości ogonowej, pleców i bioder – w aucie, biurze i w domu.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Tysiące osób już chłodzi wino z NORIKS WineCooler – prętem ze stali nierdzewnej z nalewakiem, bez wiaderka z lodem i bez rozwodnionego wina.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
     </div>
   </section>
   </div>
@@ -483,6 +495,12 @@ if (  has_term( array( 'koszulki' , 'orto-majica', 'orto-majica-darila'), 'produ
   if ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) { $rv_fallback_title = 'Skarpety robocze NORIKS Tradesman'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) { $rv_fallback_title = 'NORIKS ShiftClog | Chodaki robocze z miękką podeszwą'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) { $rv_fallback_title = 'NORIKS ShapeShorts | Męskie spodenki kompresyjne z wysokim stanem'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('tank') ) { $rv_fallback_title = 'NORIKS Comfort | Koszulka z wbudowanym biustonoszem'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) { $rv_fallback_title = 'NORIKS UtilityPants | Elastyczne wodoodporne spodnie robocze z 10 kieszeniami'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) { $rv_fallback_title = 'NORIKS PureTitan | Patelnia w 100% z czystego tytanu'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) { $rv_fallback_title = 'NORIKS ShapeBody | Modelujące body'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('leash') ) { $rv_fallback_title = 'NORIKS Leash | Zwijana smycz zabezpieczająca do telefonu ze stalową linką'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) { $rv_fallback_title = 'NORIKS KneeSleeve | Opaski kompresyjne na kolana i nogi (para)'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slim') ) { $rv_fallback_title = 'NORIKS Slim majtki modelujące'; }
 
   // Include review pools
@@ -510,6 +528,18 @@ if (  has_term( array( 'koszulki' , 'orto-majica', 'orto-majica-darila'), 'produ
     include get_stylesheet_directory() . '/auto_reviews/PL_shiftclog.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) {
     include get_stylesheet_directory() . '/auto_reviews/PL_shapeshorts.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('tank') ) {
+    include get_stylesheet_directory() . '/auto_reviews/PL_tank.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) {
+    include get_stylesheet_directory() . '/auto_reviews/PL_utilitypants.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) {
+    include get_stylesheet_directory() . '/auto_reviews/PL_puretitan.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) {
+    include get_stylesheet_directory() . '/auto_reviews/PL_gordura.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ) {
+    include get_stylesheet_directory() . '/auto_reviews/PL_leash.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) {
+    include get_stylesheet_directory() . '/auto_reviews/PL_kneesleeve.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ) {
   include get_stylesheet_directory() . '/auto_reviews/PL_slim.php';
   } else
@@ -945,6 +975,12 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
         noriks_is_type('tradesman') ||
         noriks_is_type('shiftclog') ||
         noriks_is_type('shapeshorts') ||
+        noriks_is_type('tank') ||
+        noriks_is_type('utilitypants') ||
+        noriks_is_type('puretitan') ||
+        noriks_is_type('gordura') ||
+        noriks_is_type('leash') ||
+        noriks_is_type('kneesleeve') ||
         noriks_is_type('slim')
   );
   // fotografije osoba: samo na odjeci (majice, bokserice, kompleti), ne na ortopedskim pomagalima
@@ -960,7 +996,7 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
     // Izdelki z lastnim imenom v karticah mnenj ne smejo dobiti nakljucnega izdelka iz kataloga.
   $rv_own_name = ( function_exists('noriks_is_type') && (
       noriks_is_type('cloud') || noriks_is_type('cloath') || noriks_is_type('hyd') || noriks_is_type('snug')
-   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('slim')
+   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('tank') || noriks_is_type('utilitypants') || noriks_is_type('puretitan') || noriks_is_type('gordura') || noriks_is_type('leash') || noriks_is_type('kneesleeve') || noriks_is_type('slim')
    || noriks_is_type('controlpro') || noriks_is_type('kidsnest') || noriks_is_type('ortopedski-jastuk')
    || noriks_is_type('bunion') || noriks_is_type('fisiorest') || noriks_is_type('ortopas')
    || noriks_is_type('norikshers') || noriks_is_type('kompresijske-nogavice') ) );
@@ -1771,6 +1807,126 @@ $slim_faq = array(
     'answer'    => 'Tak, masz <strong>30 dni</strong> na zwrot pieniędzy lub wymianę rozmiaru. Wystarczy e-mail, bez formularzy.'),
 );
 
+$is_p6_tank = ( function_exists('noriks_is_type') && noriks_is_type('tank') );
+$p6_tank_faq = array(
+  array('questioon' => 'Jakie są zalety koszulki z wbudowanym biustonoszem?',
+    'answer'    => 'Koszulka ma wbudowany biustonosz, więc nie potrzebujesz już tego z fiszbinami. Jest miękka, przewiewna i wygładza plecy bez widocznych linii biustonosza – tak wygodna, że zapominasz, że ją nosisz.'),
+  array('questioon' => 'Czy wbudowany biustonosz naprawdę podtrzyma mój biust?',
+    'answer'    => 'Tak. Wbudowany biustonosz powstał po to, by dawać prawdziwe podtrzymanie przez cały dzień – to nie jest tylko cienka gumka. Pozostaje na miejscu, unosi i trzyma bez kłucia i wrzynania się.'),
+  array('questioon' => 'Jaki rozmiar wybrać?',
+    'answer'    => 'Wybierz rozmiar według obwodu biustu: S 84 – 89 cm, M 89 – 97 cm, L 97 – 104 cm, XL 104 – 112 cm, 2XL 112 – 119 cm, 3XL 119 – 127 cm. Jeśli jesteś między dwoma rozmiarami, weź większy dla luźniejszego kroju albo mniejszy dla mocniejszego podtrzymania.'),
+  array('questioon' => 'Czy wkładki są wszyte, czy się przesuwają?',
+    'answer'    => 'Wkładki są wszyte i nie przesuwają się – ani w ciągu dnia, ani po praniu.'),
+  array('questioon' => 'Jak ją prać?',
+    'answer'    => 'Pierz w pralce w zimnej wodzie, na delikatnym programie, i susz na płasko lub na wieszaku. Unikaj suszarki bębnowej, aby tkanina i wbudowany biustonosz służyły dłużej.'),
+  array('questioon' => 'Jakie kolory są dostępne?',
+    'answer'    => 'Beżowy, czarny i biały, w rozmiarach od S do 3XL.'),
+  array('questioon' => 'A jeśli nie będzie mi pasować?',
+    'answer'    => 'Masz 30 dni na zwrot pieniędzy lub wymianę rozmiaru. Dostawa jest darmowa przy zamówieniach powyżej 300 zł, a płacisz za pobraniem – dopiero, gdy paczka dotrze.'),
+);
+
+$is_p6_utilitypants = ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') );
+$p6_utilitypants_faq = array(
+  array('questioon' => 'Jaki rozmiar zamówić?',
+    'answer'    => 'Krój jest <strong>od normalnego do wąskiego</strong>. Jeśli jesteś między dwoma rozmiarami, <strong>polecamy zamówić większy rozmiar</strong>. Przed zakupem sprawdź tabelę rozmiarów: od S (talia 78–82 cm) do 3XL (talia 102–107 cm).'),
+  array('questioon' => 'Czy spodnie są naprawdę wodoodporne?',
+    'answer'    => 'Tak. Wzmocniony <strong>softshell</strong> nie chłonie wody jak tradycyjne spodnie robocze z płótna czy dżinsu — woda po prostu spływa z tkaniny, więc przez <strong>cały dzień masz sucho i wygodnie</strong>, i w deszczu, i gdy klęczysz na mokrym podłożu.'),
+  array('questioon' => 'Ile mają kieszeni?',
+    'answer'    => '<strong>10 funkcjonalnych kieszeni:</strong> 2 głębokie górne z przodu, 2 bezpieczne boczne na udach zapinane na zamek, 2 kieszenie na miarkę z rzepem, 2 tylne i 2 kieszenie na śrubokręt lub nożyczki. Do tego mają <strong>zaczep na narzędzia</strong> przy szlufce.'),
+  array('questioon' => 'Czy są wygodne przez cały dzień pracy?',
+    'answer'    => 'Tak. Tkanina <strong>rozciąga się w 4 kierunkach</strong> i podąża za twoimi ruchami, a przewiewna warstwa odprowadzająca wilgoć zapobiega gromadzeniu się potu — nawet podczas 12-godzinnego dnia pracy. Są lekkie, a przy tym wygodne także na kolanach.'),
+  array('questioon' => 'Czy są wystarczająco wytrzymałe na budowę?',
+    'answer'    => 'Tak. Zaprojektowano je specjalnie dla fachowców i osób pracujących na zewnątrz: mają <strong>wzmocnienia w miejscach naprężeń</strong>, <strong>podwójne kolana</strong> i <strong>tkaninę rip-stop odporną na rozdarcia</strong>. Warstwa zewnętrzna Power-shell jest elastyczna i mocna oraz zapobiega widocznym śladom przetarć.'),
+  array('questioon' => 'Czy mogę je nosić przez cały rok?',
+    'answer'    => 'Tak. NORIKS UtilityPants powstały na <strong>wszystkie 4 pory roku</strong>: w chłodne poranki grzeją, a w ciągu dnia nie przegrzewają dzięki przewiewnej warstwie odprowadzającej wilgoć.'),
+  array('questioon' => 'W jakich kolorach i długościach są dostępne?',
+    'answer'    => 'Są dostępne w <strong>2 kolorach: szarym i czarnym</strong>. Występują w jednej długości; wewnętrzna długość nogawki rośnie wraz z rozmiarem — od 76,2 cm (S) do 80,2 cm (3XL).'),
+  array('questioon' => 'Ile mam czasu na zwrot produktu?',
+    'answer'    => 'Masz <strong>prawo do zwrotu w ciągu 30 dni</strong> od otrzymania zamówienia, jeśli produkt jest w oryginalnym opakowaniu i w stanie nowym. Potrzebujesz innego rozmiaru? Napisz do nas, a pomożemy ci w wymianie.'),
+  array('questioon' => 'Ile kosztuje dostawa?',
+    'answer'    => '<strong>Darmowa dostawa przy zamówieniach powyżej 300 zł.</strong> Możesz też zapłacić za pobraniem.'),
+);
+
+$is_p6_puretitan = ( function_exists('noriks_is_type') && noriks_is_type('puretitan') );
+$p6_puretitan_faq = array(
+  array('questioon' => 'Czy jedzenie przywiera do patelni?',
+    'answer'    => 'Nie, i właśnie to wyróżnia czysty tytan. W odróżnieniu od zwykłej patelni ze stali nierdzewnej nie potrzebujesz specjalnych sztuczek ani długiego rozgrzewania – gotujesz normalnie. Jedzenie naturalnie słabo przywiera do kutej powierzchni z czystego tytanu, bez żadnej powłoki chemicznej.'),
+  array('questioon' => 'Dlaczego tytan, a nie klasyczna patelnia z powłoką?',
+    'answer'    => 'Powłoka klasycznej patelni z czasem się zużywa i łuszczy, więc co kilka lat trzeba ją wymieniać. Patelnia z czystego tytanu nie ma powłoki – nie ma PFAS, PTFE ani PFOA – więc nie ma się co zużyć ani złuszczyć.'),
+  array('questioon' => 'Czy pasuje do mojej płyty?',
+    'answer'    => 'Tak – do wszystkich: indukcyjnej, gazowej, elektrycznej i ceramicznej. Dno jest z ferrytycznej stali nierdzewnej, więc działa też na indukcji, a patelnię możesz włożyć do piekarnika do 260 °C.'),
+  array('questioon' => 'Czy mogę używać metalowych przyborów?',
+    'answer'    => 'Tak. Możesz używać metalowych łopatek, trzepaczek i szczypiec – patelnia nie ma powłoki, która mogłaby się porysować albo zedrzeć.'),
+  array('questioon' => 'Jak ją czyścić?',
+    'answer'    => 'Wystarczy ciepła woda, odrobina płynu i jedno pociągnięcie gąbką. Nic nie przywiera i się nie przypala, więc czyszczenie trwa kilka sekund. Patelnię można też myć w zmywarce.'),
+  array('questioon' => 'Jaki rozmiar wybrać?',
+    'answer'    => '26 cm – dla 1–2 osób (3 jajka), na jajka, warzywa i ryby. 28 cm – najbardziej uniwersalny wybór dla 2–3 osób (5 jajek). 30 cm – dla rodziny i na większe posiłki (8 jajek), steki i całe dania.'),
+  array('questioon' => 'Czy rączka się nagrzewa?',
+    'answer'    => 'Nie. Rączka jest wykonana tak, że nie przegrzewa się nawet po dłuższym gotowaniu. Można ją też zdjąć – wtedy patelnie idealnie układają się jedna w drugiej.'),
+  array('questioon' => 'Czy mogę ją zwrócić?',
+    'answer'    => 'Tak. Masz 30 dni na zwrot pieniędzy. Dostawa jest darmowa przy zamówieniach powyżej 300 zł, a płacisz za pobraniem, gdy paczka dotrze.'),
+);
+
+$is_p6_gordura = ( function_exists('noriks_is_type') && noriks_is_type('gordura') );
+$p6_gordura_faq = array(
+  array('questioon' => 'Czym jest NORIKS ShapeBody?',
+    'answer'    => 'NORIKS ShapeBody to jednoczęściowe body modelujące, od ramiączek po krótkie nogawki. Nosi się je jako pierwszą warstwę, bezpośrednio na skórze, pod sukienką, spódnicą lub spodniami.'),
+  array('questioon' => 'Czy do body mogę nosić swój biustonosz?',
+    'answer'    => 'Tak. Góra body jest otwarta i kończy się tuż pod biustem, więc nosisz do niego biustonosz, który już masz — klasyczny, bez ramiączek lub sportowy. Biustonosz możesz założyć przed body albo po nim.'),
+  array('questioon' => 'Jak zakłada się i zapina body?',
+    'answer'    => 'Z przodu ma listwę z rzędem haftek od linii pod biustem do dolnej części brzucha. Rozepnij haftki, włóż nogi w nogawki, podciągnij body przez biodra, załóż ramiączka na ramiona i zapnij haftki od dołu do góry. W ten sposób zakładasz i zdejmujesz body samodzielnie, bez niczyjej pomocy.'),
+  array('questioon' => 'Jakie są ramiączka i nogawki?',
+    'answer'    => 'Ramiączka są szerokie i wykonane z tej samej tkaniny co body, więc nie wrzynają się w ramiona jak cienkie tasiemki. Krótkie nogawki sięgają do połowy uda i są wykończone koronką w kolorze body.'),
+  array('questioon' => 'Czy body widać pod ubraniem?',
+    'answer'    => 'Body ma gładki krój, górna krawędź jest prosta i biegnie pod biustem, a nogawki kończą się koronką zamiast grubego brzegu. Do jasnych ubrań wybierz beż, a do ciemnych czerń.'),
+  array('questioon' => 'W jakich kolorach jest dostępne?',
+    'answer'    => 'NORIKS ShapeBody jest dostępne w dwóch kolorach: <strong>beżowym</strong> i <strong>czarnym</strong>. Oba mają ten sam krój, te same haftki z przodu i to samo koronkowe wykończenie nogawek.'),
+  array('questioon' => 'Jakie są rozmiary?',
+    'answer'    => 'Body jest dostępne w sześciu rozmiarach: <strong>S, M, L, XL, 2XL i 3XL</strong>. Jest skrojone tak, by przylegać do ciała, a haftki z przodu powinny dać się zapiąć bez wysiłku. Jeśli jesteś między dwoma rozmiarami, napisz do nas przed zamówieniem.'),
+  array('questioon' => 'A jeśli rozmiar nie będzie pasować?',
+    'answer'    => 'Masz <strong>30 dni na zwrot</strong>. Dostawa jest darmowa powyżej 300 zł, a płacisz za pobraniem — dopiero, gdy paczka do ciebie dotrze.'),
+);
+
+$is_p6_leash = ( function_exists('noriks_is_type') && noriks_is_type('leash') );
+$p6_leash_faq = array(
+  array('questioon' => 'Czy złodziej może po prostu przeciąć linkę?',
+    'answer'    => 'Linka ma stalowy rdzeń, a nie tkaninę czy plastik. Szybki ruch lub cięcie nic nie daje – złodzieje zwykle rezygnują, gdy tylko poczują opór.'),
+  array('questioon' => 'Czy nadal mogę ładować telefon?',
+    'answer'    => 'Ładowanie bezprzewodowe i MagSafe działają z włożoną płytką. Do ładowania kablem wyjmujesz płytkę w kilka sekund – bez kleju i bez śladów.'),
+  array('questioon' => 'Czy pasuje do mojego telefonu i etui?',
+    'answer'    => 'Tak. Cienka płytka mieści się między dowolnym telefonem a etui, w iPhonie i na Androidzie, także przy grubych etui ochronnych. Jeśli twoje etui zapina się na telefonie, smycz działa.'),
+  array('questioon' => 'Czy karabinek może się przypadkowo otworzyć?',
+    'answer'    => 'Nie. Karabinek zakręca się na gwint, więc nie otworzy się w tłumie, na szlaku ani na koncercie. Otwiera się tylko wtedy, gdy go odkręcisz.'),
+  array('questioon' => 'Jak długa jest linka?',
+    'answer'    => 'Stalowa linka wysuwa się do 60 cm, mniej więcej na pełną długość ręki, i sama się zwija.'),
+  array('questioon' => 'Czy mogę odpiąć telefon, kiedy chcę?',
+    'answer'    => 'Tak. Jednym ruchem odpinasz haczyk od płytki, a gdy wychodzisz, znów go przypinasz.'),
+  array('questioon' => 'Ile trwa dostawa?',
+    'answer'    => 'Zamówienia wysyłamy szybko, a dostawa jest darmowa przy zamówieniach powyżej 300 zł. Płacisz za pobraniem, gdy paczka dotrze.'),
+  array('questioon' => 'A jeśli nie będzie mi odpowiadać?',
+    'answer'    => 'Masz 30 dni na zwrot pieniędzy – bez komplikacji i bez pytań.'),
+);
+
+$is_p6_kneesleeve = ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') );
+$p6_kneesleeve_faq = array(
+  array('questioon' => 'Do czego służą opaski kompresyjne?',
+    'answer'    => 'Opaski powstały po to, by poruszać się z większą pewnością. Dają dodatkowe wsparcie stawu podczas aktywności sportowej lub po intensywnym wysiłku, podążają za twoimi ruchami i zapewniają poczucie większej stabilności i wygody.'),
+  array('questioon' => 'Jak ich używać?',
+    'answer'    => 'Noś je jako dodatek podczas aktywności sportowej – dla większego wsparcia na treningu lub przy dłuższym wysiłku. Nie musisz nosić ich cały czas: zakładaj je, gdy chcesz więcej wsparcia i wygody.'),
+  array('questioon' => 'Moje wymiary są między dwoma rozmiarami. Który wybrać?',
+    'answer'    => 'Polecamy mniejszy rozmiar – wtedy opaski będą najlepiej przylegać. Rozmiar wybierz według obwodu uda w najszerszym miejscu (S 35–45 cm, M 46–50 cm, L 51–57 cm, XL 58–63 cm, 2XL 64–69 cm, 3XL 70–75 cm).'),
+  array('questioon' => 'Czy mogę je nosić pod spodniami lub dżinsami?',
+    'answer'    => 'Tak, pod szerszymi, wygodnymi spodniami lub dżinsami. Każda opaska ma tylko 2 mm grubości.'),
+  array('questioon' => 'Co dostanę w opakowaniu?',
+    'answer'    => 'Jedną parę opasek – na lewą i prawą nogę. Dla równomiernego wsparcia zalecamy noszenie ich w parze.'),
+  array('questioon' => 'Jak o nie dbać?',
+    'answer'    => 'Zalecamy pranie ręczne w zimnej wodzie, ale możesz je też prać w pralce. Susz na płasko, na powietrzu, aby zachowały elastyczność. Nie prasować, nie wybielać, nie czyścić chemicznie.'),
+  array('questioon' => 'Jakie kolory są dostępne?',
+    'answer'    => 'Czarny w rozmiarach od S do 3XL i biały od S do XL.'),
+  array('questioon' => 'Czy mogę je zwrócić?',
+    'answer'    => 'Tak. Masz 30 dni na zwrot pieniędzy. Dostawa jest darmowa przy zamówieniach powyżej 300 zł, a płacisz za pobraniem, gdy paczka dotrze.'),
+);
+
 $is_shapeshorts = ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') );
 $shapeshorts_faq = array(
   array('questioon' => 'Czym różnią się od zwykłej bielizny modelującej?',
@@ -2016,10 +2172,16 @@ $mamabelt_faq = array(
     'answer'    => 'Masz 30 dni na zwrot pieniędzy. Dostawa jest darmowa przy zamówieniach powyżej 300 zł, a płacisz za pobraniem przy odbiorze paczki.'),
 );
 
-$faq_pick = function( $title, $list ) use ( $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_faq, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_kidsnest_faq, $kidsnest_faq, $is_jastuk_faq, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
+$faq_pick = function( $title, $list ) use ( $is_p6_tank, $p6_tank_faq, $is_p6_utilitypants, $p6_utilitypants_faq, $is_p6_puretitan, $p6_puretitan_faq, $is_p6_gordura, $p6_gordura_faq, $is_p6_leash, $p6_leash_faq, $is_p6_kneesleeve, $p6_kneesleeve_faq, $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_faq, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_kidsnest_faq, $kidsnest_faq, $is_jastuk_faq, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
   $is_info = ( stripos( (string) $title, 'produk' ) !== false );
   if ( $is_snug && $is_info ) { return $snug_faq; }
   if ( $is_kompwom && $is_info ) { return $kompwom_faq; }
+  if ( $is_p6_tank && $is_info ) { return $p6_tank_faq; }
+  if ( $is_p6_utilitypants && $is_info ) { return $p6_utilitypants_faq; }
+  if ( $is_p6_puretitan && $is_info ) { return $p6_puretitan_faq; }
+  if ( $is_p6_gordura && $is_info ) { return $p6_gordura_faq; }
+  if ( $is_p6_leash && $is_info ) { return $p6_leash_faq; }
+  if ( $is_p6_kneesleeve && $is_info ) { return $p6_kneesleeve_faq; }
   if ( $is_shapeshorts && $is_info ) { return $shapeshorts_faq; }
   if ( $is_shiftclog && $is_info ) { return $shiftclog_faq; }
   if ( $is_tradesman && $is_info ) { return $tradesman_faq; }
