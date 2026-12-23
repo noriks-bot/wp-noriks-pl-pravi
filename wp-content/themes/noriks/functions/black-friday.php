@@ -17,6 +17,7 @@
  *   /christmas-boxers-packs/  paketi bokseric z bozicnim znizanjem (9. 12. 2026)
  *   /christmas-sets/          kompleti majice + bokserice z bozicnim znizanjem (9. 12. 2026)
  *   /new-year-top9/, /new-year-all/  novoletni kopiji /christmas-top9/ in /christmas/ (21. 12. 2026)
+ *   /new-year-boxers/         paketi bokseric z novoletnim znizanjem 20 % (23. 12. 2026)
  *
  * Po vzoru fitocanin.com/pages/black-friday-2026: temen hero, tekoci trak, kartice
  * z redno ceno, BF popustom in koncno ceno. Cen NE spreminjamo — stran prikaze
@@ -64,6 +65,8 @@ function noriks_bf_strani() {
         'new-year-shirts'   => array( 'naslov' => 'Noworoczna wyprzedaż Shirts', 'tip' => 'majice', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50, 'popust_kosi' => array( 3 => 56, 6 => 62, 9 => 65, 12 => 67, 15 => 70 ) ),
         'new-year-tees'     => array( 'naslov' => 'Noworoczna wyprzedaż Tees', 'tip' => 'enojne', 'slog' => 'zvezde', 'dogodek' => 'ny', 'kos' => 20.99 ),
         'new-year-sets'     => array( 'naslov' => 'Noworoczna wyprzedaż Sets', 'tip' => 'kompleti', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50 ),
+        // 23. 12. 2026 (Dejan): novoletna stran paketov bokseric, le malo znizana (20 % namesto bozicnih 35 %) [novoletna-bokserice 2026-12-23]
+        'new-year-boxers'   => array( 'naslov' => 'Noworoczna wyprzedaż Boxers', 'tip' => 'bokserice-paketi', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 20 ),
         // 21. 12. 2026 (Dejan): novoletni kopiji strani /christmas-top9/ in /christmas/ — isti izdelki, vrstni red, cene in kartice kot na bozicnih; novoleten videz, besedila brez daril in bozica [novoletna-top9-all 2026-12-21]
         'new-year-top9'     => array( 'naslov' => 'Noworoczna wyprzedaż Top 9', 'tip' => 'top9', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
         'new-year-all'      => array( 'naslov' => 'Noworoczna wyprzedaż', 'tip' => 'vse', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
@@ -172,6 +175,7 @@ function noriks_bf_novoleto() {
         'sek_b'      => 'NA NOWY ROK',
         'sub_maj'    => 'Zestawy koszulek w noworocznych cenach – wybierz rozmiar i zamów.',
         'sub_kom'    => 'Koszulki i bokserki razem w noworocznych cenach – wybierz rozmiary i zamów.',
+        'sub_box'    => 'Zestawy bokserek w noworocznych cenach – wybierz rozmiar i zamów.',   // stran new-year-boxers [novoletna-bokserice 2026-12-23]
         'sub_kos'    => 'Wszystkie koszulki po {C} za sztukę – dowolnie łącz kolory i rozmiary.',
     );
 }
