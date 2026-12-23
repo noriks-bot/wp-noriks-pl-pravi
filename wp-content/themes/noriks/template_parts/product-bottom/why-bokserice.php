@@ -70,7 +70,7 @@ $bx_col = get_template_directory_uri() . '/img/boksarice-barve/';
 
 <section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Zaprojektowane na co dzień. Sprawdzone na mężczyznach o każdej budowie.</h2><p>Krój dopracowywaliśmy na mężczyznach o każdej budowie, od S do 5XL, aż były wygodne od rana do wieczora: gumka się nie wpija, nogawki zostają na miejscu. Każde zamówienie sprawdzamy przed wysyłką, aby dotarło w idealnym stanie.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $bx_vid . 'boksarice-pack.mp4' . $bx_ver ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $bx_img . 'boksarice-8-za-ceno-3.jpg' . $bx_ver ); ?>" alt="" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">SPRYTNY ZAKUP</p><h2 class="fis-h2">8 bokserek w cenie trzech ze sklepu</h2><p>Jedne dobre bokserki z modalu kosztują w sklepie 45–60 zł. W NORIKS w pakiecie 4+4 GRATIS dostajesz osiem bokserek za 189 zł, czyli 23,63 zł za sztukę. Bez kompromisów w kroju i materiale, z 30 dniami na wymianę rozmiaru.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $bx_img . 'boksarice-8-za-ceno-3.jpg' . $bx_ver ); ?>" alt="" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">SPRYTNY ZAKUP</p><h2 class="fis-h2">8 bokserek w cenie pięciu ze sklepu</h2><p>Jedne dobre bokserki z modalu kosztują w sklepie 45–60 zł. W NORIKS w pakiecie 4+4 GRATIS dostajesz osiem bokserek za 265 zł, czyli 33,12 zł za sztukę. Bez kompromisów w kroju i materiale, z 30 dniami na wymianę rozmiaru.</p></div></div></section>
 
 <style>
 .nk-cmp{padding:48px 0;background:#fff}
@@ -96,7 +96,7 @@ $bx_col = get_template_directory_uri() . '/img/boksarice-barve/';
 @media (max-width:600px){.nk-cmp-row>div{padding:12px 10px;font-size:13.5px}.nk-cmp-price{font-size:17px}}</style>
 <section class="nk-cmp"><div class="fis-wrap"><h2 class="fis-h2 fis-center">NORIKS kontra inne marki</h2><p class="nk-cmp-sub">Nie wszystkie bokserki są takie same. Oto dlaczego nasze się opłacają.</p>
 <div class="nk-cmp-card">
-<div class="nk-cmp-row nk-cmp-head"><div></div><div><div class="nk-cmp-brand">NORIKS</div><div class="nk-cmp-price">23,63–34,75 zł</div><div class="nk-cmp-note">za sztukę, zależnie od pakietu</div></div><div><div class="nk-cmp-brand">Inne marki</div><div class="nk-cmp-price">45–60 zł</div><div class="nk-cmp-note">za sztukę</div></div></div>
+<div class="nk-cmp-row nk-cmp-head"><div></div><div><div class="nk-cmp-brand">NORIKS</div><div class="nk-cmp-price">33,12–48,75 zł</div><div class="nk-cmp-note">za sztukę, zależnie od pakietu</div></div><div><div class="nk-cmp-brand">Inne marki</div><div class="nk-cmp-price">45–60 zł</div><div class="nk-cmp-note">za sztukę</div></div></div>
 <div class="nk-cmp-row"><div>Modal premium zamiast zwykłej bawełny</div><div><span class="nk-yes">✓</span></div><div><span class="nk-no">✕</span></div></div>
 <div class="nk-cmp-row"><div>Bez zapachu nawet po długim dniu</div><div><span class="nk-yes">✓</span></div><div><span class="nk-no">✕</span></div></div>
 <div class="nk-cmp-row"><div>Nogawki zostają na miejscu</div><div><span class="nk-yes">✓</span></div><div><span class="nk-no">✕</span></div></div>
@@ -105,7 +105,7 @@ $bx_col = get_template_directory_uri() . '/img/boksarice-barve/';
 <div class="nk-cmp-row"><div>Bez drapiącej metki</div><div><span class="nk-yes">✓</span></div><div><span class="nk-no">✕</span></div></div>
 <div class="nk-cmp-row"><div>30 dni na darmową wymianę rozmiaru</div><div><span class="nk-yes">✓</span></div><div><span class="nk-no">✕</span></div></div>
 </div>
-<p class="nk-cmp-foot">Najniższa cena 23,63 zł za sztukę w pakiecie 4+4 GRATIS.</p>
+<p class="nk-cmp-foot">Najniższa cena 33,12 zł za sztukę w pakiecie 4+4 GRATIS.</p>
 </div></section>
 
 <style>
